@@ -1,0 +1,6 @@
+export * from "./getPoints"
+export * from "./useGetRegularTable"
+export * from "./useGetComparedToSameRoundLastYearTable"
+export * from "./useGetComparedToSameGameLastYearTable"
+export * from "./useGetKonstgrassTable"
+export * from "./useGetRealgrassTable"
